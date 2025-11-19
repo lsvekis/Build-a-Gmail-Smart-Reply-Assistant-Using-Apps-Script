@@ -1,0 +1,26 @@
+{
+  "timeZone": "America/Toronto",
+  "runtimeVersion": "V8",
+  "exceptionLogging": "STACKDRIVER",
+  "addOns": {
+    "common": {
+      "name": "Gmail Smart Reply Assistant (Gemini)",
+      "logoUrl": "https://www.gstatic.com/images/icons/material/system/1x/email_black_24dp.png",
+      "layoutProperties": {
+        "primaryColor": "#4285F4",
+        "secondaryColor": "#FFFFFF"
+      }
+    },
+    "gmail": {
+      "name": "Gmail Smart Reply Assistant",
+      "logoUrl": "https://www.gstatic.com/images/icons/material/system/1x/email_black_24dp.png",
+      "contextualTriggers": [
+        {
+          "unconditional": {},
+          "onTriggerFunction": "onGmailMessageOpen"
+        }
+      ],
+      "authorizationCheckFunction": "getGeminiApiKey_"
+    }
+  }
+}
